@@ -125,7 +125,7 @@ These are real jobs Lightfolio users asked about. Cotlet lets ChatGPT, Claude or
 
 #### Can ChatGPT or Claude list the Lightfolio galleries that expire in 14 days with no download yet and set the reminder?
 
-Partly. Lightfolio can send gallery expiration reminder emails on its own from the Email Templates in the Studio Manager. With Cotlet, ChatGPT or Claude lists the galleries that expire soon with no download and shows you the reminder email. Nothing changes until you say yes.
+Yes. Lightfolio can send gallery expiration reminder emails on its own from the Email Templates in the Studio Manager. With Cotlet, an automation checks every morning in the cloud for galleries expiring in 14 days with no download and sends the reminder. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List my Lightfolio galleries that expire within 14 days with no download yet, and show me the reminder email each client would get."
 
@@ -219,7 +219,7 @@ As an API endpoint: Yes. Save the order check as an endpoint in Cotlet and call 
 
 #### Can AI keep my Lightfolio account tidy so I spend less time on admin?
 
-Partly. Lightfolio sends some emails on its own, such as gallery expiration reminders. With Cotlet, your agent runs a weekly check of your Lightfolio account: expiring galleries, unpaid invoices, unsigned contracts and open slots. It lists what needs you, and changes nothing until you say yes.
+Yes. Lightfolio sends some emails on its own, such as gallery expiration reminders. With Cotlet, an automation runs a weekly check in the cloud, sends reminders for expiring galleries, unpaid invoices and unsigned contracts, and lists open slots. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Check my Lightfolio account and list galleries about to expire, unpaid invoices, unsigned contracts and open mini session slots in one short summary."
 
